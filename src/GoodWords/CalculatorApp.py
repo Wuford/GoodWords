@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from WordsAlgebra import qAlg
+from .WordsAlgebra import qAlg
 import re
 
 class finite_stack():

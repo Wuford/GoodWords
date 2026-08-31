@@ -1,5 +1,13 @@
 #25-12-9
 
+"""Core symbolic computation for the quantized enveloping algebra ``U_q(g)``.
+
+Implements words over root indices, their formal linear combinations
+("sentences"), Lyndon factorization, q-integers / q-binomial coefficients,
+and reduction of word expressions by the Serre relations of a complex simple
+Lie algebra (types A--G).  Coefficients are simplified with sympy.
+"""
+
 import sympy as sp
 from typing import List, Dict, Tuple
 

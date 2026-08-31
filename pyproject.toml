@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goodwords"
+version = "0.1.1"
+description = "Symbolic computation toolkit for quantized enveloping algebras (good words problems)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "sympy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
