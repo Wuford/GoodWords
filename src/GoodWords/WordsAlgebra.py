@@ -1,6 +1,6 @@
 #25-12-9
 
-"""Core symbolic computation for the quantized enveloping algebra ``U_q(g)``.
+"""Core symbolic computation for the split i-quantum group.
 
 Implements words over root indices, their formal linear combinations
 ("sentences"), Lyndon factorization, q-integers / q-binomial coefficients,
@@ -241,7 +241,7 @@ class qAlg(object):
                 break
     
     def Serre_relations(self):
-        #default serre relations for split i-quantum with \xi_i = q_i^{-1}
+        #default serre relations for split i-quantum groups with \xi_i = q_i^{-1}
         relations = {}
         for i in range(1, self.rank+1):
             for j in range(1, self. rank+1):

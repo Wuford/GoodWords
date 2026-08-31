@@ -1,8 +1,10 @@
 # GoodWords
 
-Symbolic computation toolkit for the **quantized enveloping algebra**
-`U_q(g)` of a complex simple Lie algebra — a research tool developed to help
-with "good words" problems in Lie theory (the author's PhD area).
+Symbolic computation toolkit for the **split i-quantum group**
+ of a complex simple Lie algebra — a research tool developed to help
+with "good words" problems in Lie theory. 
+It can also work for quantized enveloping algebras if you change 
+the Serre relations function in WordsAlgebra with all RightSide set to empty.
 
 ## What it does
 
@@ -11,7 +13,8 @@ Given a complex simple Lie type (A–G), the package
 - builds the **Cartan matrix** automatically from the Lie type string
   (including the long/short root cases of B, C, F, G and the exceptional
   types E6–E8),
-- generates the **Serre relations** of the quantized enveloping algebra,
+- generates the **Serre relations** of the corresponding split i-quantum group 
+  with parameters $\xi_i = q_i^{-1}$,
 - reduces arbitrary word expressions against those relations with sympy
   symbolic simplification,
 - provides `Word` / `Sentence` arithmetic and **Lyndon factorization**
@@ -32,7 +35,7 @@ Requires Python >= 3.9 and [sympy](https://www.sympy.org/).
 ```python
 from GoodWords import qAlg
 
-# Quantized enveloping algebra of type A2.
+# Split i-quantum group of type A2.
 A = qAlg(LieType="A2")
 
 # Reduce the word expression w(1, <1,1,2>, 2) using the Serre relations:

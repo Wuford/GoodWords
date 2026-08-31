@@ -1,4 +1,4 @@
-"""GoodWords: symbolic computation toolkit for quantized enveloping algebras.
+"""GoodWords: symbolic computation toolkit for spilt i-quantum groups.
 
 This package helps address "good words" problems in the quantized enveloping
 algebra ``U_q(g)`` of a complex simple Lie algebra.  It provides
